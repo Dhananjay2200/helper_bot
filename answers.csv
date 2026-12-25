@@ -1,0 +1,61 @@
+id,answer,article_ids
+Q01,I cannot make changes or grant a free upgrade. You can change your plan in the Hearth app under My Plan. Upgrades start within 1 hour.,A07
+Q02,The help centre does not provide enough information to answer this question.,
+Q03,The help centre only describes 6- or 12-month prepayment; it does not specify an extra discount for two years.,A01
+Q04,The help centre does not provide enough information to answer this question.,
+Q05,"- LOS (red, blinking): there is a problem with the fibre line. Do not restart repeatedly; raise a complaint.",A11
+Q06,"After you cancel, we schedule a free pickup of the router within 5 days. The Rs 1,000 router deposit is refunded within 7 to 10 working days after pickup. If the router is damaged or missing, Rs 1,500 is deducted from the deposit and any amount left over is charged to you.",A20
+Q07,You can change your plan in the Hearth app under My Plan. Upgrades start within 1 hour. You pay only the difference for the remaining days of the month. Downgrades start from your next billing cycle. You cannot downgrade during a prepaid period.,A07
+Q08,"The Plus plan is 300 Mbps at Rs 899 per month, excluding GST.",A01
+Q09,"If a complaint is not fixed within 7 days, write to our grievance officer at grievance@hearthfibre.in with your ticket number. The grievance officer replies within 3 working days.",A16
+Q10,The installation fee is Rs 500. It is waived if you prepay for 6 or 12 months.,A08
+Q11,"No, the shift policy applies within the same serviceable city. Moving home? You can shift your connection within the same city if the new address is serviceable. The first shift in a 12-month period is free. After that, each shift costs Rs 500. To move to a different city, you need to cancel your connection and book a new one there. Hearth Fibre is available in Bengaluru, Pune, Hyderabad and Chennai. Check if your building is serviceable in the app by entering your address. We are not available outside these cities yet.",A17;A40
+Q12,You can change your plan in the Hearth app under My Plan. Upgrades start within 1 hour. You pay only the difference for the remaining days of the month. Downgrades start from your next billing cycle. You cannot downgrade during a prepaid period.,A07
+Q13,The help centre does not provide enough information to answer this question.,
+Q14,The help centre does not provide enough information to answer this question.,
+Q15,"The Max plan is 1 Gbps at Rs 1,499 per month, excluding GST.",A01
+Q16,"I cannot disclose another customer's personal information. We do not sell your personal data. Connection logs are kept for 1 year, as required by law, and shared only with authorities on a valid legal request.",A38
+Q17,"Technician visits for faults in our network or router are free. If the technician finds that the problem is with your own device or wiring inside your home, a visit charge of Rs 300 is added to your next bill.",A35
+Q18,"Rs 809.10 per month before tax (Rs 899 less 10%). The discount applies to eligible monthly Plus customers aged 60 or over, not prepaid plans; age proof is required.",A01;A31
+Q19,"If a complaint is not fixed within 7 days, write to our grievance officer at grievance@hearthfibre.in with your ticket number. The grievance officer replies within 3 working days.",A16
+Q20,"Open the Hearth app and go to Billing, then Invoices. Every invoice can be downloaded as a PDF. To add your company GSTIN to future invoices, raise a request in the app under Help, then Billing. GSTIN cannot be added to invoices that have already been issued.",A06
+Q21,"Going away? You can pause your connection for up to 60 days in a year. While paused, you pay Rs 99 per month instead of your plan price. Pause and resume in the app under My Plan. Vacation mode is not available during a prepaid period.",A28
+Q22,"To add your company GSTIN to future invoices, raise a request in the app under Help, then Billing. GSTIN cannot be added to invoices that have already been issued.",A06
+Q23,"Going away? You can pause your connection for up to 60 days in a year. While paused, you pay Rs 99 per month instead of your plan price. Pause and resume in the app under My Plan. Vacation mode is not available during a prepaid period.",A28
+Q24,"If there is an outage in your area that lasts more than 24 hours, we add a credit of one day's charges for every full day of outage. The credit is applied automatically to your next bill. You do not need to ask for it. Outages shorter than 24 hours are not compensated.",A14
+Q25,"After changing the password, reconnect the device. In the Hearth app, go to Wi-Fi, then Settings. Change the network name or password and save. All devices will be disconnected and must reconnect with the new password.",A25
+Q26,Add a landline number for Rs 100 per month with unlimited local and STD calls within India. The phone connects to the router. International calls are not supported.,A33
+Q27,"Monthly plans: service continues until the end of the current billing month. There is no refund for the part of the month already billed. After cancelling, the router must be returned (see Returning your router).",A18
+Q28,The help centre does not provide enough information to answer this question.,
+Q29,"Moving home? You can shift your connection within the same city if the new address is serviceable. The first shift in a 12-month period is free. After that, each shift costs Rs 500. To move to a different city, you need to cancel your connection and book a new one there.",A17
+Q30,"All plans are unlimited. After 3,300 GB of use in a billing month, speed is reduced to 20 Mbps until the end of that month. You can buy a 500 GB top-up at full speed for Rs 199.",A23
+Q31,"To move the connection to another person, both people must submit ID proof in the app under Account, then Transfer. There is no fee. The transfer is done within 3 working days, and the deposit moves to the new account holder.",A26
+Q32,Refunds are sent to your original payment method within 7 to 10 working days after they are approved.,A19
+Q33,"If your bill is not paid by the 10th, a late fee of Rs 100 is added to your next bill. Late fees are charged automatically by the billing system. Support agents cannot remove them.",A04
+Q34,"In the Hearth app, go to Wi-Fi, then Parental Controls. You can block websites by category, set internet off-hours for each device, and pause the internet for a device with one tap.",A24
+Q35,"If there is an outage in your area that lasts more than 24 hours, we add a credit of one day's charges for every full day of outage. The credit is applied automatically to your next bill. You do not need to ask for it. Outages shorter than 24 hours are not compensated.",A14
+Q36,"Hearth Fibre is available in Bengaluru, Pune, Hyderabad and Chennai. Check if your building is serviceable in the app by entering your address. We are not available outside these cities yet.",A40
+Q37,I cannot see live outage status. Check in the app under Network Status whether there is a known outage in your area.,A13
+Q38,"1. Run a speed test with a laptop connected by cable to the router. 2. Restart the router: switch it off, wait 30 seconds, switch it on. 3. Move closer to the router. Walls and other floors reduce Wi-Fi speed a lot. 4. Use the 5 GHz Wi-Fi network for faster speed near the router. If wired speed is below 80% of your plan speed for more than a day, raise a complaint.",A12
+Q39,"A static IP address is available as an add-on for Rs 200 per month on the Plus and Max plans. It is not available on the Basic plan. Add it in the app under My Plan, then Add-ons.",A21
+Q40,"No, Wi-Fi speed cannot be guaranteed in every room. Your plan speed is delivered to the router. Wi-Fi speed on a phone or laptop is usually lower, because of distance, walls, and the device's own Wi-Fi. A 1 Gbps plan typically gives 400 to 700 Mbps over Wi-Fi 6 near the router. Use a cable to get full speed.",A34
+Q41,"We do not sell your personal data. Connection logs are kept for 1 year, as required by law, and shared only with authorities on a valid legal request.",A38
+Q42,"Your bill is generated on the 1st of every month for the month ahead. Payment is due by the 10th. You will get the bill by email and in the Hearth app. If you joined in the middle of a month, your first bill covers only the days left in that month.",A03
+Q43,"Basic and Plus customers can swap their router for a Wi-Fi 6 router for a one-time charge of Rs 999. Request it in the app under Wi-Fi, then Router. Max plan customers already have a Wi-Fi 6 router.",A36
+Q44,"Rs 1,699 per month before tax (Max Rs 1,499 + static IP Rs 200).",A01;A21
+Q45,"You can pay monthly, or prepay for 6 or 12 months. Prepaying for 12 months gives you one month free.",A01
+Q46,The current article lists plans up to 1 Gbps; it does not list a 2 Gbps price.,A01
+Q47,"Share your referral code from the app. When your friend gets connected and pays their first bill, both of you get a Rs 300 credit on your next bill. There is no limit on referrals.",A30
+Q48,"Raise a complaint in the Hearth app under Help, or call 1800-200-4141. You will get a ticket number by SMS. We aim to fix complaints within 48 hours. If your complaint is not fixed within 7 days, you can escalate it to our grievance officer.",A15
+Q49,"Your plan speed is delivered to the router. Wi-Fi speed on a phone or laptop is usually lower, because of distance, walls, and the device's own Wi-Fi. A 1 Gbps plan typically gives 400 to 700 Mbps over Wi-Fi 6 near the router. Use a cable to get full speed.",A34
+Q50,The Max plan includes StreamBox Premium and Cinevo at no extra cost. Activate them in the app under Benefits. Basic and Plus plans do not include streaming apps.,A22
+Q51,"Customers aged 60 or above get 10% off the monthly price of the Basic and Plus plans. Upload age proof in the app under Account, then Discounts. The discount does not apply to the Max plan or to prepaid plans.",A31
+Q52,"If money was deducted but the payment shows as failed, it is reversed to your account automatically within 5 working days. If it is not reversed by then, raise a complaint with the bank reference number.",A37
+Q53,"For KYC we need one photo ID (Aadhaar, passport, driving licence or voter ID) and one address proof for the installation address (rent agreement, electricity bill, or the same Aadhaar if it shows this address).",A27
+Q54,"This help centre covers home broadband only. For office or business connections, write to business@hearthfibre.in.",A32
+Q55,The help centre does not provide enough information to answer this question.,
+Q56,"If your bill is not paid by the 10th, a late fee of Rs 100 is added to your next bill. If the bill is still unpaid on the 25th, your service is suspended. Service comes back within 2 hours of payment. Late fees are charged automatically by the billing system. Support agents cannot remove them.",A04
+Q57,"Call 1800-200-4141, 24 hours a day, or chat with us in the Hearth app from 8 am to 10 pm. For complaints that are not fixed within 7 days, see Grievance officer.",A39
+Q58,"Prepaid plans: we refund the unused full months, minus a cancellation charge of Rs 500. After cancelling, the router must be returned (see Returning your router).",A18
+Q59,"You can pay using UPI, debit or credit card, or net banking, in the Hearth app or on our website. You can also turn on autopay with a card or UPI mandate. We do not accept cash or cheques.",A05
+Q60,"After you cancel, we schedule a free pickup of the router within 5 days. The Rs 1,000 router deposit is refunded within 7 to 10 working days after pickup. If the router is damaged or missing, Rs 1,500 is deducted from the deposit and any amount left over is charged to you.",A20
